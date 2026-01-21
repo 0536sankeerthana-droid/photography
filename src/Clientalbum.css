@@ -1,0 +1,9 @@
+.clicont{
+    height: 800px;
+    width:auto;
+    background-color: rgb(247, 233, 233);
+    border-radius: 10px;
+    border-color: blue;
+    display: flex;
+    flex-direction:row;
+}
